@@ -1,0 +1,13 @@
+"""
+Requirements file for S7 Assignment
+PyTorch CNN with specific architecture requirements
+"""
+
+torch>=1.9.0
+torchvision>=0.10.0
+numpy>=1.21.0
+matplotlib>=3.3.0
+tqdm>=4.62.0
+albumentations>=1.1.0
+opencv-python>=4.5.0
+torchsummary>=1.5.1
